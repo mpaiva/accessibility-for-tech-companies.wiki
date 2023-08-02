@@ -1,7 +1,3 @@
-# Chapter 1
-
-## Introduction
-
 In the rapidly evolving digital world, technology is becoming an integral part of our daily lives. It is not just a matter of convenience; for many, it's an essential tool for communication, education, employment, and much more. But what happens when technology isn't accessible to everyone? What are the implications for individuals who are excluded from these technological advancements due to disabilities or other barriers? This book seeks to explore these critical questions and provide a comprehensive guide to building accessibility into technology organizations.
 
 ## Background on Accessibility
